@@ -1,7 +1,7 @@
 .\" *********************************** start of \input{common.tex}
 .\" *********************************** end of \input{common.tex}
 '\" t
-.\" Manual page created with latex2man on Tue Aug 29 11:41:44 2023
+.\" Manual page created with latex2man on Mon Jun  1 20:45:19 2026
 .\" NOTE: This file is generated, DO NOT EDIT.
 .de Vb
 .ft CW
@@ -12,7 +12,7 @@
 
 .fi
 ..
-.TH "UNW\\_INIT\\_LOCAL" "3libunwind" "29 August 2023" "Programming Library " "Programming Library "
+.TH "UNW\\_INIT\\_LOCAL" "3libunwind" "01 June 2026" "Programming Library " "Programming Library "
 .SH NAME
 unw_init_local
 \-\- initialize cursor for local unwinding 
@@ -72,7 +72,7 @@ is not.
 .PP
 If the unw_context_t
 is known to be a signal frame (i.e., 
-from the third argument in a sigaction handler on linux), 
+from the third argument in a sigaction handler on Linux), 
 unw_init_local2()
 should be used for correct initialization 
 on some platforms, passing the UNW_INIT_SIGNAL_FRAME

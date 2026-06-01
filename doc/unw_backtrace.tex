@@ -36,7 +36,7 @@ calling \Func{unw\_backtrace}().
 In case you want to obtain the backtrace from a specific \Type{unw\_context\_t},
 you can call \Func{unw\_backtrace2} with that context passing \Const{0} for flag.
 If the \Type{unw\_context\_t} is known to be a signal frame (i.e., from the third argument
-in a sigaction handler on linux), \Func{unw\_backtrace2} can be used to collect
+in a sigaction handler on Linux), \Func{unw\_backtrace2} can be used to collect
 only the frames before the signal frame passing the \Const{UNW\_INIT\_SIGNAL\_FRAME} flag.
 
 \section{Return Value}

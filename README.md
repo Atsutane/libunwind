@@ -53,7 +53,7 @@ This library supports several architecture/operating-system combinations:
 | FreeBSD | PPC32        | ✓      |
 | FreeBSD | PPC64        | ✓      |
 | FreeBSD | RISC-V       | ✓      |
-| QNX     | Aarch64      | ✓      |
+| QNX     | AArch64      | ✓      |
 | QNX     | x86-64       | ✓      |
 | Solaris | x86-64       | ✓      |
 

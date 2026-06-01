@@ -38,7 +38,7 @@ including \File{$<$libunwind.h$>$}, whereas \Func{unw\_init\_remote}()
 is not.
 
 If the \Type{unw\_context\_t} is known to be a signal frame (i.e.,
-from the third argument in a sigaction handler on linux),
+from the third argument in a sigaction handler on Linux),
 \Func{unw\_init\_local2}() should be used for correct initialization
 on some platforms, passing the \Const{UNW\_INIT\_SIGNAL\_FRAME} flag.
 
